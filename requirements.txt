@@ -1,0 +1,12 @@
+streamlit>=1.50
+supabase>=2.9
+dlib-bin
+face_recognition_models
+setuptools<81
+scikit-learn
+numpy
+pandas
+pillow
+segno
+bcrypt
+altair
